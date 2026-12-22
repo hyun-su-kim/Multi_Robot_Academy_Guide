@@ -7,6 +7,22 @@
 
 >_상담 예약 Web 으로 상담을 예약하고, 방문자 UI 를 통해 예약을 확인하면 음성과 함께 멀티 안내 로봇이 목적지까지 안내._
 
+---
+
+<h2 align="center">🎬 시연 영상</h2>
+
+<p align="center">
+  <a href="https://youtu.be/5gKaiLq4XnY">
+    <img src="https://img.youtube.com/vi/5gKaiLq4XnY/maxresdefault.jpg" alt="Multi-Robot Academy Guide 시연 영상" width="720">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/5gKaiLq4XnY">▶ 시연 영상 보기 (YouTube)</a>
+</p>
+
+---
+
 ## Table of Contents
 
 1. [프로젝트 소개](#1-프로젝트-소개)
@@ -14,7 +30,6 @@
 3. [프로젝트 설계](#3-프로젝트-설계)
 4. [기능 설명](#4-기능-설명)
 5. [실행 방법](#5-실행-방법)
-6. [시연 영상](#6-시연-영상)
 
 ---
 
@@ -341,17 +356,3 @@ ros2 launch ulsan_dispatcher dispatcher_launch.py                  # 임무 디�
 ros2 launch ulsan_gui gui_launch.py                                 # 관제 GUI
 uvicorn ulsan_reservation.main:app --host 0.0.0.0 --port 8000      # 예약 백엔드 (FastAPI + MySQL)
 ```
-
----
-
-## 6. 시연 영상
-
-<p align="center">
-  <a href="https://youtu.be/5gKaiLq4XnY">
-    <img src="https://img.youtube.com/vi/5gKaiLq4XnY/maxresdefault.jpg" alt="Multi-Robot Academy Guide 시연 영상" width="60%">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://youtu.be/5gKaiLq4XnY">▶ 시연 영상 보기 (YouTube)</a>
-</p>
